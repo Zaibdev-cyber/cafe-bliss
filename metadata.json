@@ -1,0 +1,6 @@
+{
+  "name": "Cafe Bliss",
+  "description": "Premium luxurious website for Cafe Bliss in Minchinabad, Pakistan. Every Bite Brings Bliss.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
